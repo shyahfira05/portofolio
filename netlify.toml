@@ -1,0 +1,3 @@
+[build]
+command = "echo statis"
+publish = "versi-netlify"
